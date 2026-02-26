@@ -6,7 +6,7 @@ import Image from 'next/image';
 
 export default function Hero() {
   return (
-    <section className="relative min-h-[90vh] flex items-center pt-20">
+    <section className="relative min-h-[65vh] sm:min-h-[90vh] flex items-center pt-20">
       {/* Background image */}
       <div className="absolute inset-0 z-0">
         <Image
@@ -16,6 +16,7 @@ export default function Hero() {
           className="object-cover"
           priority
           sizes="100vw"
+          unoptimized
         />
         <div
           className="absolute inset-0 bg-gradient-to-r from-coco-black/85 via-coco-black/60 to-transparent"

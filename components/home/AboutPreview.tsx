@@ -23,6 +23,7 @@ export default function AboutPreview() {
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"
+                unoptimized
               />
               <div
                 className="absolute bottom-0 left-0 bg-coco-red px-6 py-4 -translate-y-4 translate-x-4"

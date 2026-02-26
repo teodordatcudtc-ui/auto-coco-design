@@ -2,6 +2,7 @@
 const nextConfig = {
   reactStrictMode: true,
   images: {
+    unoptimized: true, // Bypass Vercel Image Optimization (avoid 5K limit)
     remotePatterns: [
       {
         protocol: 'https',

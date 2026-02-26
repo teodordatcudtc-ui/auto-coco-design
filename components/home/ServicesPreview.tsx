@@ -85,6 +85,7 @@ export default function ServicesPreview() {
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                   sizes="(max-width: 768px) 100vw, 33vw"
+                  unoptimized
                 />
                 <div className="absolute top-4 left-4 w-12 h-12 bg-coco-red flex items-center justify-center text-xl">
                   {service.icon}
